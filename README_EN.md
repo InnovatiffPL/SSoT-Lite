@@ -121,7 +121,6 @@ The architecture is modular: each tool's role is defined by the data it is respo
 ***
 
 ## Documentation
-## Documentation
 [`docs/`](docs/README.md) contains sample protocols (v1.0, October 2025): expert vetting, expert credentialing and SSoT updates. Each one defines fields, owning systems, decision conditions, error handling and field mapping between tools. They are a deliberate selection, not the complete project documentation, which stays private at this stage.
 
 Process diagrams (2025 design, redrawn from the original mind maps):
