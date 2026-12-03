@@ -118,6 +118,8 @@ The architecture is modular: each tool's role is defined by the data it is respo
 
 > First-come-first-served assignment favours speed over best fit; vetting and credentialing levels were meant to limit that risk.
 
+> Step 3.4 from diagrams lists "access keys" among the data on the Trello project card. The intent was a reference to the client's entry in the secure access repository from step 2.2, never keys stored in plain text, and the Trello board was meant for the Coretex team only. The original map doesn't spell this out, so in a build the card would hold only a link to the vault entry, with keys scoped per client and revoked after the project.
+
 ***
 
 ## Documentation
