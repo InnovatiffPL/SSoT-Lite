@@ -125,13 +125,13 @@ The architecture is modular: each tool's role is defined by the data it is respo
 
 Process diagrams (2025 design, redrawn from the original mind maps):
 
-- [From request to onboarding: overview](docs/diagrams/2-request-to-onboarding-overview.png)
-- [1. Value qualification & sales](docs/diagrams/3-onboarding-sales-qualification.png)
-- [2. Legal & operational protection](docs/diagrams/4-onboarding-legal-protection.png)
-- [3. Technical readiness](docs/diagrams/5-onboarding-technical-readiness.png)
-- [Initial consultation: decision process](docs/diagrams/6-initial-consultation-decision-tree.png)
+- [From request to onboarding: overview](docs/2-request-to-onboarding-overview.png)
+- [1. Value qualification & sales](docs/3-onboarding-sales-qualification.png)
+- [2. Legal & operational protection](docs/4-onboarding-legal-protection.png)
+- [3. Technical readiness](docs/5-onboarding-technical-readiness.png)
+- [Initial consultation: decision process](docs/6-initial-consultation-decision-tree.png)
 
-![From request to onboarding: overview](docs/diagrams/2-request-to-onboarding-overview.png)
+![From request to onboarding: overview](docs/2-request-to-onboarding-overview.png)
 
 ***
 
